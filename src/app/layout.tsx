@@ -1,13 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist } from "next/font/google";
 import "./globals.css";
-
-const geist = Geist({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-geist",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Tanmay Mulwande — Senior Analyst | P&C Insurance Operations",
@@ -50,7 +42,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={geist.variable} suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body className="min-h-screen bg-[#FFFFFF] font-sans text-[#20242A] antialiased">
         <noscript>
           <style>{`[data-intro-loader] { display: none !important; } .hero-stagger, .hero-plate, .reveal { opacity: 1 !important; transform: none !important; }`}</style>

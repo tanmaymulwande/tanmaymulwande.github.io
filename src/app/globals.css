@@ -10,8 +10,8 @@
   --color-champagne: #a68b61;
   --color-border-subtle: #e5e8eb;
 
-  /* Single consistent modern sans-serif family throughout */
-  --font-sans: var(--font-geist), -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  /* Single consistent modern sans-serif family (no build-time font fetch) */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 :root {
