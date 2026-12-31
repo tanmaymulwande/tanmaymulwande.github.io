@@ -47,6 +47,8 @@ export const NAV_ITEMS: NavItem[] = [
   { id: "contact", label: "Contact" },
 ];
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const PROFILE = {
   name: "Tanmay Mulwande",
   monogram: "TM",
@@ -57,9 +59,9 @@ export const PROFILE = {
   heroDescription:
     "Experienced insurance operations professional specialising in policy administration, claims management, stakeholder coordination and continuous process improvement.",
   experienceLabel: "6+ Years of Experience",
-  resumePath: "/Tanmay-Mulwande-Resume.pdf",
+  resumePath: `${BASE_PATH}/Tanmay-Mulwande-Resume.pdf`,
   resumeFilename: "Tanmay-Mulwande-Resume.pdf",
-  portraitSrc: "/portrait.jpg",
+  portraitSrc: `${BASE_PATH}/portrait.jpg`,
   portraitAlt: "Executive portrait of Tanmay Mulwande",
   email: "tanmay.mulwande@outlook.com",
   phone: "+91 7709765518",

@@ -1,30 +1,17 @@
 import type { NextConfig } from "next";
 
+const BASE_PATH = "/tanmay-mulwande-portfolio";
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  output: "export",
+  basePath: BASE_PATH,
+  trailingSlash: true,
   images: {
-    formats: ["image/avif", "image/webp"],
+    unoptimized: true,
   },
-  async headers() {
-    return [
-      {
-        source: "/Tanmay-Mulwande-Resume.pdf",
-        headers: [
-          {
-            key: "Content-Type",
-            value: "application/pdf",
-          },
-          {
-            key: "Content-Disposition",
-            value: 'attachment; filename="Tanmay-Mulwande-Resume.pdf"',
-          },
-          {
-            key: "Cache-Control",
-            value: "public, max-age=3600, must-revalidate",
-          },
-        ],
-      },
-    ];
+  env: {
+    NEXT_PUBLIC_BASE_PATH: BASE_PATH,
   },
 };
 
